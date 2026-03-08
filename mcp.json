@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "reference": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-reference",
+      	"./skills"
+      ]
+    }
+  }
+}
